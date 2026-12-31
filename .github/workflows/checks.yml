@@ -1,0 +1,36 @@
+name: Check Plans
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - node: 22
+            tz: America/Los_Angeles
+          - node: 24
+            tz: Pacific/Kiritimati
+    env:
+      TZ: ${{ matrix.tz }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: ${{ matrix.node }}
+          package-manager-cache: false
+      - run: node tools/preflight.mjs
+      - run: node --test
+      - run: node tools/demo.mjs dist/plans-demo.html en
