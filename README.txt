@@ -1,11 +1,10 @@
-Планы (PWA, офлайн)
+Планы / Plans
 
-Как установить на iPhone:
-1) Размести папку на любом HTTPS-хостинге (GitHub Pages / Netlify / Vercel / Cloudflare Pages).
-2) Открой ссылку в Safari на iPhone.
-3) Кнопка «Поделиться» → «На экран Домой» (Add to Home Screen).
-4) Запусти с иконки. После первого открытия приложение работает офлайн.
+Открыть планировщик       https://galex5x.github.io/plans-app/?lang=ru
+Попробовать на примере    https://galex5x.github.io/plans-app/?demo=1&lang=ru
 
-Важно:
-- Данные хранятся локально на телефоне (localStorage).
-- Сделай экспорт в JSON на всякий случай (Настройки → Скачать экспорт).
+Инструкция по установке, офлайн-режиму и переносу данных — README.ru.md.
+Перед очисткой браузера открой «Мои данные» и скачай JSON.
+
+English guide and developer quick start — README.md.
+License — MIT. See LICENSE.

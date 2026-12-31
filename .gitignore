@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+coverage/
+dist/
+plans-backup-*.json
+plans-export.json
+*.ics
+.env
+.env.*
